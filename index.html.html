@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Orvion — Performance Sportswear</title>
+  <meta name="description" content="Orvion: durable, breathable sportswear engineered for performance." />
+  <link rel="icon" href="#" />
+  <style>
+    :root{--accent:#0f766e;--accent-2:#06b6d4;--bg:#0f172a;--card:#0b1220;--muted:#94a3b8}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,#071029 0%,#041026 100%);color:#e6eef6}
+    .container{max-width:980px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:8px 0 20px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .features{display:flex;flex-direction:column;gap:12px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature .dot{width:10px;height:10px;border-radius:4px;background:var(--accent);margin-top:6px}
+    .cta{display:flex;gap:12px;margin-top:16px}
+    .btn{padding:12px 18px;border-radius:10px;background:var(--accent);color:white;border:0;cursor:pointer;font-weight:600}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.08)}
+    .mockup{height:360px;border-radius:12px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01))}
+    .mockup img{max-width:100%;border-radius:8px}
+    footer{margin-top:28px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}
+    .socials a{color:var(--muted);text-decoration:none;margin-left:12px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.mockup{order:-1}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">O</div>
+        <div>
+          <div style="font-weight:700">Orvion</div>
+          <div style="font-size:12px;color:var(--muted)">Performance Sportswear</div>
+        </div>
+      </div>
+      <nav style="display:flex;gap:12px;align-items:center">
+        <a href="#products" style="color:var(--muted);text-decoration:none">Products</a>
+        <a href="#about" style="color:var(--muted);text-decoration:none">About</a>
+        <a href="#" class="btn" style="padding:8px 12px">Shop Now</a>
+      </nav>
+    </header>
+
+    <section class="hero" style="margin-top:28px">
+      <div class="card">
+        <h1>Sportswear that performs — and lasts.</h1>
+        <p class="lead">Breathable, durable fabrics engineered for intense movement. For training, running, and everyday wear.</p>
+
+        <div class="features">
+          <div class="feature"><div class="dot"></div><div><strong>Breathable fabric</strong><div style="color:var(--muted);font-size:14px">Keeps you cool under pressure.</div></div></div>
+          <div class="feature"><div class="dot"></div><div><strong>Long-lasting</strong><div style="color:var(--muted);font-size:14px">Retains shape and color after many washes.</div></div></div>
+          <div class="feature"><div class="dot"></div><div><strong>Engineered fit</strong><div style="color:var(--muted);font-size:14px">Designed for full range of motion.</div></div></div>
+        </div>
+
+        <div class="cta">
+          <button class="btn">Get 10% off — Join Waitlist</button>
+          <button class="btn ghost">See Collection</button>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:14px">Free shipping over ₹999 • 30-day returns</div>
+      </div>
+
+      <aside class="mockup card">
+        <img src="https://via.placeholder.com/300x220.png?text=Orvion+Product+Mockup" alt="product mockup">
+        <div style="text-align:center;color:var(--muted)"><strong>Orvion Aero Tee</strong><div style="font-size:13px">Lightweight | Breathable | Durable</div></div>
+      </aside>
+    </section>
+
+    <section id="about" style="margin-top:28px" class="card">
+      <h2 style="margin-top:0">Why Orvion?</h2>
+      <p style="color:var(--muted)">We started Orvion to fix the gap between style and performance. Our fabrics are tested for breathability, stretch, and durability so you can focus on your workout—not your gear.</p>
+
+      <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+        <div style="flex:1;min-width:200px" class="card"><strong>Designed for athletes</strong><div style="color:var(--muted);font-size:13px">Patterned and tested with real trainers.</div></div>
+        <div style="flex:1;min-width:200px" class="card"><strong>Sustainable choices</strong><div style="color:var(--muted);font-size:13px">Eco-conscious materials and packaging.</div></div>
+      </div>
+    </section>
+
+    <section id="products" style="margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+      <div class="card"><img src="https://via.placeholder.com/400x260.png?text=Product+1" style="width:100%;border-radius:8px"><h3>Orvion Aero Tee</h3><div style="color:var(--muted)">₹799</div></div>
+      <div class="card"><img src="https://via.placeholder.com/400x260.png?text=Product+2" style="width:100%;border-radius:8px"><h3>Orvion Flex Shorts</h3><div style="color:var(--muted)">₹999</div></div>
+      <div class="card"><img src="https://via.placeholder.com/400x260.png?text=Product+3" style="width:100%;border-radius:8px"><h3>Orvion Run Jacket</h3><div style="color:var(--muted)">₹1499</div></div>
+    </section>
+
+    <footer>
+      <div>© Orvion 2025 • Made with care</div>
+      <div class="socials">Follow us:
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="X/Twitter">X</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
